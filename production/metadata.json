@@ -1,0 +1,62 @@
+{
+  "episode": "ساعة أفضل يوم — الحلقة الأولى (Best Day Clock — Episode 1)",
+  "created": "2026-12",
+  "duration_s": 300,
+  "shots_count": 138,
+  "narration": {
+    "language": "ar",
+    "engine": "edge-tts",
+    "voice": "ar-SA-HamedNeural",
+    "rate": "+4%",
+    "max_gap_s": 0.18
+  },
+  "audio_mix": {
+    "target_lufs": -14,
+    "true_peak_dbtp": -1.8
+  },
+  "scene_engine": {
+    "internal_fps": 15,
+    "timeline_end_s": 300
+  },
+  "final_video": {
+    "resolution": "1920x1080",
+    "fps": 60,
+    "codec": "H.264 (x264, CRF 18)",
+    "audio": "AAC",
+    "container": "MP4",
+    "full_file": "bestday-ep1-1080p.mp4",
+    "full_size_mb": 185.5
+  },
+  "parts": [
+    {
+      "file": "bestday-part0.mp4",
+      "start_s": 0,
+      "end_s": 60,
+      "size_mb": 46.6
+    },
+    {
+      "file": "bestday-part1.mp4",
+      "start_s": 60,
+      "end_s": 120,
+      "size_mb": 40.5
+    },
+    {
+      "file": "bestday-part2.mp4",
+      "start_s": 120,
+      "end_s": 180,
+      "size_mb": 28.6
+    },
+    {
+      "file": "bestday-part3.mp4",
+      "start_s": 180,
+      "end_s": 240,
+      "size_mb": 33.3
+    },
+    {
+      "file": "bestday-part4.mp4",
+      "start_s": 240,
+      "end_s": 300,
+      "size_mb": 36.5
+    }
+  ]
+}
